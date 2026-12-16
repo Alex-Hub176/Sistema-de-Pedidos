@@ -44,9 +44,6 @@ Consulta por ID;
 Validação de nome, preço, quantidade e ID.
 
 ### 🧾 Pedidos
-
-A estrutura de pedidos já está sendo construída, incluindo:
-
 Criação de pedidos;
 Associação do pedido a um usuário;
 Controle de status;
@@ -73,12 +70,14 @@ Linguagens e ferramentas
 * PostgreSQL
 * Git 
 * GitHub
+* Pytest
 
 ### Bibliotecas
 
 * psycopg — conexão com PostgreSQL;
 * python-dotenv — gerenciamento de variáveis de ambiente;
 * Tkinter — interface gráfica.
+* Pytest — Testes automatizados
 
 ---
 
@@ -111,7 +110,18 @@ Sistema-de-Pedidos/
 │   ├── produto_service.py
 │   └── usuario_service.py
 │
+├── tests/
+│   ├── integration/
+│       ├── test_produto_service.py
+│       └── test_usuario_service.py
+│   ├── unit/
+│       ├── __init__.py
+│       └── test_validacoes.py
+│   └── conftest.py
+│
 ├── utils/
+│   ├── __init__.py
+│   ├── erros.py
 │   └── validacoes.py
 │
 ├── interface_principal.py
@@ -194,18 +204,8 @@ O projeto continuará evoluindo conforme novos conceitos forem estudados.
 
 ### Organização e Back-end
 
-* Finalizar PedidoService;
-* Padronizar o retorno dos Services;
-* Melhorar o tratamento de exceções;
 * Melhorar as validações;
 * Revisar consultas SQL.
-
-### Testes
-
-* Criar testes automatizados;
-* Testar Services;
-* Testar validações;
-* Testar operações dos Repositories.
 
 ### Interface e API
 
